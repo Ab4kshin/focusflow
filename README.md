@@ -13,6 +13,8 @@ A mobile app for managing focus, Pomodoro sessions, tasks, and progress tracking
 - 🌓 **Dark Mode** — full light/dark theme support
 - 💾 **Local-only storage** — all data stays on device, no account required
 
+<video src="https://github.com/user-attachments/assets/7363e557-9767-4c3c-9167-cdd6f1ccc392" autoplay loop muted playsinline width="100%"></video>
+
 ## 🏗️ Architecture
 
 The project follows **Clean Architecture**, with each feature split into `data`, `domain`, and `presentation` layers:
